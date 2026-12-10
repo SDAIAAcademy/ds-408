@@ -1,0 +1,40 @@
+report,report_owner,metric_ref
+Monthly finance pack,Finance controller,billed_amount
+Monthly finance pack,Finance controller,collection %
+Monthly finance pack,Finance controller,cash_collected_fytd
+Monthly finance pack,Finance controller,arpa
+Board pack,Finance controller,billed_amount
+Board pack,Finance controller,collection_rate
+Board pack,Finance controller,RHI
+Board pack,Finance controller,active_lines
+Collections weekly,Collections director,collections rate
+Collections weekly,Collections director,arrears_over_90
+Collections weekly,Collections director,collected_30
+Collections weekly,Collections director,promise_to_pay_kept
+Collections region scorecard,Collections director,collections_score
+Collections region scorecard,Collections director,collection_rate
+Customer care scorecard,Head of customer care,complaints
+Customer care scorecard,Head of customer care,on-time payers %
+Customer care scorecard,Head of customer care,FCR
+Customer care scorecard,Head of customer care,median_resolution_days
+Care quality review,Head of customer care,complaint rate
+Care quality review,Head of customer care,repeat_complaints
+Care quality review,Head of customer care,billing_complaint_share
+Network monthly,Data platform lead,traffic
+Network monthly,Data platform lead,data_per_line
+Network monthly,Data platform lead,roaming_mb
+Regional managers dashboard,Data platform lead,region_health_index
+Regional managers dashboard,Data platform lead,complaints
+Regional managers dashboard,Data platform lead,billed_amount
+Regional managers dashboard,Data platform lead,active subscriptions
+Retail targets,Finance controller,ARPA
+Retail targets,Finance controller,fibre_uptake
+Retail targets,Finance controller,customer_value_index
+Data platform health,Data platform lead,legacy_kpi_pack
+Data platform health,Data platform lead,data_gb
+Executive daily,Finance controller,cash collection rate
+Executive daily,Finance controller,complaints
+Executive daily,Finance controller,active_lines
+Disputes tracker,Finance controller,disputed_amount
+Disputes tracker,Finance controller,billing_complaints
+Disputes tracker,Finance controller,credit_notes
